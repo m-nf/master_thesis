@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <g stroke="#37474F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- axes -->
+    <path d="M4 20V6" />
+    <path d="M4 20h12" />
+    <!-- line chart -->
+    <path d="M6 16l3-4 3 2 2-3" />
+    
+    <g transform="translate(16,5)">
+      <!-- top trapezoid -->
+      <path d="M0 0H6L3.8 3H2.2L0 0Z" fill="#0A8F2D" stroke="#37474F" />
+      <!-- stem -->
+      <rect x="2" y="3" width="2" height="4.5" rx="0.8" fill="#0A8F2D" stroke="#37474F" />
+    </g>
+
+
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<RCC>
+  <qresource>
+    <file>logo_candles.png</file>
+    <file>icons_black/icon-backtest-bw.svg</file>
+    <file>icons_black/icon-database-query-bw.svg</file>
+    <file>icons_black/icon-download-bw.svg</file>
+    <file>icons_black/icon-help-bw-separated-thick.svg</file>
+    <file>icons_black/icon-help-bw-separated-thin.svg</file>
+    <file>icons_black/icon-menu-hamburger-bw.svg</file>
+    <file>icons_black/icon-menu-hamburger-medium-black-bw.svg</file>
+    <file>icons_black/icon-results-analyze-bw.svg</file>
+    <file>icons_black/icon-results-bw.svg</file>
+    <file>icons_black/icon-results-filter-bw.svg</file>
+    <file>icons_black/icon-settings-bw.svg</file>
+    <file>logo_candles.png</file>
+    <file>icons_color/icon-backtest.svg</file>
+    <file>icons_color/icon-database-query.svg</file>
+    <file>icons_color/icon-download.svg</file>
+    <file>icons_color/icon-help-green-filled.svg</file>
+    <file>icons_color/icon-help-green-filled-thin.svg</file>
+    <file>icons_color/icon-menu-hamburger.svg</file>
+    <file>icons_color/icon-results.svg</file>
+    <file>icons_color/icon-results-analyze.svg</file>
+    <file>icons_color/icon-results-filter.svg</file>
+    <file>icons_color/icon-settings.svg</file>
+  </qresource>
+</RCC>
